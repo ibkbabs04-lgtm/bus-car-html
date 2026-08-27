@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Rentals</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 42px;
+      font-weight: 700;
+      color: #24103f;
+      margin-bottom: 45px;
+    }
+
+    .rental-container {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .rental-box {
+      flex: 1;
+      max-width: 500px;
+      background: #ffffff;
+      color: #333333;
+      padding: 40px 35px;
+      border: 2px solid #7b2cbf;
+      border-radius: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .rental-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(123, 44, 191, 0.15);
+    }
+
+    .rental-box h2 {
+      font-size: 28px;
+      color: #7b2cbf;
+      margin-bottom: 18px;
+    }
+
+    .rental-box p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #555555;
+    }
+
+    @media (max-width: 700px) {
+      .rental-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .rental-box {
+        width: 100%;
+      }
+
+      .section-title {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="section">
+
+    <h1 class="section-title">Our Rentals</h1>
+
+    <div class="rental-container">
+
+      <div class="rental-box">
+        <h2>Car Rental</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Suspendisse potenti. Praesent commodo, libero vitae
+          ullamcorper tincidunt, justo neque tincidunt ipsum, vel
+          consequat lorem erat at nisi.
+        </p>
+      </div>
+
+      <div class="rental-box">
+        <h2>Bus Rentals</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Integer posuere, sapien vitae consequat tincidunt, lorem
+          magna interdum justo, a tincidunt erat nulla vitae nunc.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
